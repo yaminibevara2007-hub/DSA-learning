@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0011-container-with-most-water](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0011-container-with-most-water/) | Medium |
+| [0015-3sum](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0016-3sum-closest/) | Medium |
 | [0027-remove-element](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0027-remove-element/) | Easy |
 | [0033-search-in-rotated-sorted-array](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
@@ -78,6 +79,7 @@
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0011-container-with-most-water](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0011-container-with-most-water/) | Medium |
+| [0015-3sum](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0016-3sum-closest/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0027-remove-element](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0027-remove-element/) | Easy |
@@ -304,6 +306,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0016-3sum-closest/) | Medium |
 | [0088-merge-sorted-array](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0088-merge-sorted-array/) | Easy |
 | [0148-sort-list](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0148-sort-list/) | Medium |
