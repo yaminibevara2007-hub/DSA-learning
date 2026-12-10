@@ -71,6 +71,7 @@
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/1870-minimum-speed-to-arrive-on-time/) | Medium |
 | [2094-finding-3-digit-even-numbers](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3866-first-unique-even-element](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3866-first-unique-even-element/) | Easy |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
@@ -282,6 +283,7 @@
 | [0992-subarrays-with-k-different-integers](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [2094-finding-3-digit-even-numbers](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3866-first-unique-even-element](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3866-first-unique-even-element/) | Easy |
 ## Math
@@ -372,6 +374,7 @@
 | [0412-fizz-buzz](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0412-fizz-buzz/) | Easy |
 | [0735-asteroid-collision](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0735-asteroid-collision/) | Medium |
 | [0844-backspace-string-compare](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0844-backspace-string-compare/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [3360-stone-removal-game](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3360-stone-removal-game/) | Easy |
 ## Counting
