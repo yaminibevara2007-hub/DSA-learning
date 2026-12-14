@@ -1,4 +1,3 @@
-
 class Solution {
     public int countPyramids(int[][] grid) {
 
@@ -12,8 +11,6 @@ class Solution {
         }
 
         int ans = 0;
-
-        // Normal pyramids
         for (int i = m - 2; i >= 0; i--) {
             for (int j = 1; j < n - 1; j++) {
 
@@ -28,13 +25,9 @@ class Solution {
                 }
             }
         }
-
-        // Restore original grid
         for (int i = 0; i < m; i++) {
             grid[i] = original[i].clone();
         }
-
-        // Inverse pyramids
         for (int i = 1; i < m; i++) {
             for (int j = 1; j < n - 1; j++) {
 
