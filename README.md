@@ -218,6 +218,7 @@
 | [0509-fibonacci-number](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0509-fibonacci-number/) | Easy |
 | [0918-maximum-sum-circular-subarray](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
@@ -263,6 +264,7 @@
 | [1544-make-the-string-great](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/1544-make-the-string-great/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
