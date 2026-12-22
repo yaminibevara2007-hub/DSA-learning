@@ -118,6 +118,7 @@
 | [0410-split-array-largest-sum](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0680-valid-palindrome-ii](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Database
 | Problem Name | Difficulty |
@@ -268,6 +269,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -294,6 +296,7 @@
 | [2206-divide-array-into-equal-pairs](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3866-first-unique-even-element](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3866-first-unique-even-element/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -336,6 +339,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [1552-magnetic-force-between-two-balls](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
 | [2094-finding-3-digit-even-numbers](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -396,6 +400,7 @@
 | [0229-majority-element-ii](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0229-majority-element-ii/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [2206-divide-array-into-equal-pairs](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3866-first-unique-even-element](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3866-first-unique-even-element/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
