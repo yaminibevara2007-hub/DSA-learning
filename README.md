@@ -313,6 +313,7 @@
 | [0224-basic-calculator](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0224-basic-calculator/) | Hard |
 | [0227-basic-calculator-ii](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0231-power-of-two](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0231-power-of-two/) | Easy |
+| [0319-bulb-switcher](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0319-bulb-switcher/) | Medium |
 | [0326-power-of-three](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0342-power-of-four/) | Easy |
 | [0412-fizz-buzz](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0412-fizz-buzz/) | Easy |
@@ -530,4 +531,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0225-implement-stack-using-queues/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
