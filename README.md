@@ -320,6 +320,7 @@
 | [0445-add-two-numbers-ii](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [0509-fibonacci-number](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0509-fibonacci-number/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1486-xor-operation-in-an-array](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [3360-stone-removal-game](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3360-stone-removal-game/) | Easy |
@@ -442,6 +443,7 @@
 | [0389-find-the-difference](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0389-find-the-difference/) | Easy |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
 | [0461-hamming-distance](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0461-hamming-distance/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1486-xor-operation-in-an-array](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
@@ -458,6 +460,7 @@
 | ------- | ------- |
 | [0079-word-search](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0079-word-search/) | Medium |
 | [0094-binary-tree-inorder-traversal](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -535,4 +538,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0319-bulb-switcher/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0672-bulb-switcher-ii/) | Medium |
 <!---LeetCode Topics End-->
