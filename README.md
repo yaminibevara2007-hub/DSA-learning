@@ -271,6 +271,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3894-traffic-signal-color](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3894-traffic-signal-color/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -326,6 +327,7 @@
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1486-xor-operation-in-an-array](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [3360-stone-removal-game](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3360-stone-removal-game/) | Easy |
+| [3894-traffic-signal-color](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3894-traffic-signal-color/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -400,6 +402,7 @@
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [3360-stone-removal-game](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3360-stone-removal-game/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3894-traffic-signal-color/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
