@@ -79,6 +79,7 @@
 | [3842-toggle-light-bulbs](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3866-first-unique-even-element](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3866-first-unique-even-element/) | Easy |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -205,6 +206,7 @@
 | [0713-subarray-product-less-than-k](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0724-find-pivot-index](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0724-find-pivot-index/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
