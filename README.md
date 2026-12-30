@@ -70,6 +70,7 @@
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/1870-minimum-speed-to-arrive-on-time/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2094-finding-3-digit-even-numbers](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2104-sum-of-subarray-ranges/) | Medium |
@@ -270,6 +271,7 @@
 | [1544-make-the-string-great](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/1544-make-the-string-great/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
@@ -298,6 +300,7 @@
 | [0567-permutation-in-string](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0567-permutation-in-string/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
+| [2053-kth-distinct-string-in-an-array](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2094-finding-3-digit-even-numbers](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -412,6 +415,7 @@
 | ------- | ------- |
 | [0229-majority-element-ii](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0229-majority-element-ii/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
+| [2053-kth-distinct-string-in-an-array](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3866-first-unique-even-element](https://github.com/yaminibevara2007-hub/DSA-learning/tree/main/3866-first-unique-even-element/) | Easy |
